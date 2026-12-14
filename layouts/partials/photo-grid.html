@@ -1,0 +1,25 @@
+{{- /*
+  Justified rows of photos (order reads left to right, nothing cropped) that open in
+  the lightbox. Each item's width is proportional to its aspect ratio (--r).
+  Params (dict): items, group.
+*/ -}}
+{{- $group := .group -}}
+<div class="photo-grid">
+  {{- range .items }}
+  {{- $p := partial "process-image.html" (dict "img" .img "widths" (slice 400 800 1200)) }}
+  {{- $r := div (float $p.width) $p.height }}
+  <figure class="photo-item" style="{{ printf "--r: %.4f" $r | safeCSS }}">
+    <a href="{{ $p.full }}" data-lightbox="{{ $group }}"
+      {{- with .caption }} data-caption="{{ . }}"{{ end }}
+      {{- with .camera }} data-camera="{{ . }}"{{ end }}>
+      <img src="{{ $p.src }}" srcset="{{ $p.srcset }}"
+        sizes="(max-width: 560px) 100vw, {{ printf "%.0f" (mul $r 300) }}px"
+        width="{{ $p.width }}" height="{{ $p.height }}"
+        alt="{{ .caption | default "Photo" }}" loading="lazy" decoding="async">
+    </a>
+    {{- with .caption }}
+    <figcaption>{{ . }}</figcaption>
+    {{- end }}
+  </figure>
+  {{- end }}
+</div>

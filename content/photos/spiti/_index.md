@@ -1,0 +1,85 @@
+---
+title: "Spiti"
+subtitle: "March 2026"
+weight: 40
+seriesCover: "2026-03-23-dsc04675.jpg"
+build:
+  publishResources: false
+# Captions and camera settings for each photo. Without a `photos:` list the page
+# shows every photo in this folder, sorted by file name (the date prefix).
+resources:
+  - src: "2026-03-21-dsc04328.jpg"
+    title: "A snow peak above the clouds"
+    params:
+      camera: "Sony A7 III · 28–200mm · 104mm · f/10 · 1/1250s · ISO 250"
+  - src: "2026-03-21-dsc04363.jpg"
+    title: "Monastery beneath the snow peaks"
+    params:
+      camera: "Sony A7 III · 28–200mm · 62mm · f/10 · 1/1250s · ISO 250"
+  - src: "2026-03-22-425.jpg"
+    title: "Frozen waterfall"
+    params:
+      camera: "Sony A7 III · 28–200mm · 38mm · f/14 · 1/250s · ISO 100"
+  - src: "2026-03-22-dsc04517.jpg"
+    title: "Prayer wheel and the high peaks"
+    params:
+      camera: "Sony A7 III · 28–200mm · 50mm · f/13 · 1/4000s · ISO 1000"
+  - src: "2026-03-22-464.jpg"
+    title: "Village on the cliffs at last light"
+    params:
+      camera: "Sony A7 III · 28–200mm · 39mm · f/11 · 1/3200s · ISO 5000"
+  - src: "2026-03-22-466.jpg"
+    title: "Monastery on the ridge"
+    params:
+      camera: "Sony A7 III · 28–200mm · 81mm · f/11 · 1/3200s · ISO 5000"
+  - src: "2026-03-23-dsc04675.jpg"
+    title: "A local, in the snow"
+    params:
+      camera: "Sony A7 III · 28–200mm · 43mm · f/4 · 1/60s · ISO 125"
+  - src: "2026-03-23-dsc04707.jpg"
+    title: "Earth pillars"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/6.3 · 1/1000s · ISO 80"
+  - src: "2026-03-23-2802.jpg"
+    title: "Key Monastery"
+    params:
+      camera: "Sony A7 III · 28–200mm · 97mm · f/14 · 1/1600s · ISO 1000"
+  - src: "2026-03-24-dsc04821.jpg"
+    title: "Buddha on the ridge"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/16 · 1/1600s · ISO 1000"
+  - src: "2026-03-24-dsc04836.jpg"
+    title: "Ammonite fossil"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/2.8 · 1/1600s · ISO 100"
+  - src: "2026-03-24-dsc05052-1.jpg"
+    title: "Bharal crossing the snow"
+    params:
+      camera: "Sony A7 III · 28–200mm · 200mm · f/5.6 · 1/1250s · ISO 100"
+  - src: "2026-03-24-2912.jpg"
+    title: "Bharal on the ridge"
+    params:
+      camera: "Sony A7 III · 28–200mm · 200mm · f/7.1 · 1/1250s · ISO 100"
+  - src: "2026-03-24-dsc05060.jpg"
+    title: "Braided river below the snow"
+    params:
+      camera: "Sony A7 III · 28–200mm · 42mm · f/7.1 · 1/1250s · ISO 100"
+  - src: "2026-03-25-dsc05076.jpg"
+    title: "Suspension bridge"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/16 · 1/1250s · ISO 400"
+  - src: "2026-03-25-dsc05141.jpg"
+    title: "The road through the snow"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/10 · 1/640s · ISO 100"
+  - src: "2026-03-25-dsc05161.jpg"
+    title: "Kettles on the stove"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/2.8 · 1/1250s · ISO 25600"
+  - src: "2026-03-25-dsc05173.jpg"
+    title: "Snow valley and river"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/16 · 1/1000s · ISO 500"
+---
+
+Snowbound valleys, monasteries and blue sheep, on the motorcycle in March.

@@ -1,0 +1,20 @@
+{{- /*
+  Find an image for a photos page.
+  Params (dict): page, src. `src` is a file next to `page`, or "<page path>/<file>"
+  for a photo that lives in another bundle (a post, or another photo series).
+  Fails the build with a clear message when the file is missing.
+*/ -}}
+{{- $src := .src -}}
+{{- $res := "" -}}
+{{- $dir := path.Dir $src -}}
+{{- if eq $dir "." -}}
+  {{- $res = .page.Resources.Get $src -}}
+{{- else -}}
+  {{- with site.GetPage $dir -}}
+    {{- $res = .Resources.Get (path.Base $src) -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $res -}}
+  {{- errorf "photos: %q (in %s) was not found" $src .page.File.Path -}}
+{{- end -}}
+{{- return $res -}}

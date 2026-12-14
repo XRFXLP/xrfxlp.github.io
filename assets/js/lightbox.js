@@ -9,7 +9,7 @@
   dlg.className = 'lightbox';
   dlg.setAttribute('aria-label', 'Photo viewer');
   dlg.innerHTML =
-    '<figure><img alt=""><figcaption></figcaption></figure>' +
+    '<figure><img alt=""><figcaption><span class="lb-caption"></span><span class="lb-camera"></span></figcaption></figure>' +
     '<span class="lb-count" aria-live="polite"></span>' +
     '<button type="button" class="lb-close" aria-label="Close">&times;</button>' +
     '<button type="button" class="lb-prev" aria-label="Previous photo">&lsaquo;</button>' +
@@ -17,7 +17,8 @@
   document.body.appendChild(dlg);
 
   var img = dlg.querySelector('img');
-  var cap = dlg.querySelector('figcaption');
+  var cap = dlg.querySelector('.lb-caption');
+  var cam = dlg.querySelector('.lb-camera');
   var count = dlg.querySelector('.lb-count');
   var group = [];
   var idx = 0;
@@ -33,6 +34,7 @@
     img.src = a.href;
     img.alt = thumb ? thumb.alt : '';
     cap.textContent = a.getAttribute('data-caption') || '';
+    cam.textContent = a.getAttribute('data-camera') || '';
     count.textContent = group.length > 1 ? idx + 1 + ' / ' + group.length : '';
     dlg.classList.toggle('single', group.length < 2);
     if (group.length > 1) {

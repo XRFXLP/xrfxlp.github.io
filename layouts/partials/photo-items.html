@@ -1,0 +1,24 @@
+{{- /*
+  The photos shown on a photos page, in order, as a slice of dicts: img, caption, camera.
+
+  With a `photos:` list in front matter, that list sets the order; each entry's caption
+  and camera default to the `title` and `params.camera` given to the photo under
+  `resources:` in the folder it lives in. Without a list, every image in the page's own
+  folder is shown, sorted by file name.
+*/ -}}
+{{- $page := . -}}
+{{- $items := slice -}}
+{{- with .Params.photos -}}
+  {{- range . -}}
+    {{- $img := partial "resolve-photo.html" (dict "page" $page "src" .src) -}}
+    {{- $caption := .caption | default (cond (ne $img.Title $img.Name) $img.Title "") -}}
+    {{- $camera := .camera | default ($img.Params.camera | default "") -}}
+    {{- $items = $items | append (dict "img" $img "caption" $caption "camera" $camera) -}}
+  {{- end -}}
+{{- else -}}
+  {{- range sort (.Resources.ByType "image") "Name" -}}
+    {{- $caption := cond (ne .Title .Name) .Title "" -}}
+    {{- $items = $items | append (dict "img" . "caption" $caption "camera" (.Params.camera | default "")) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $items -}}

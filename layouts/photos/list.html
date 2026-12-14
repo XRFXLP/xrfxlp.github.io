@@ -1,65 +1,61 @@
 {{- define "main" }}
+{{- $items := partial "photo-items.html" . }}
+{{- $isIndex := gt (len .Sections) 0 }}
 
 <header class="page-header">
+  {{- if not $isIndex }}
+  <div class="photo-back"><a href="{{ "photos/" | relURL }}">← All photos</a></div>
+  {{- end }}
   <h1>{{ .Title }}</h1>
-  {{- with .Description }}
-  <div class="post-description">{{ . }}</div>
+  {{- with .Params.subtitle }}
+  <div class="photo-subtitle">{{ . }} · {{ len $items }} photos</div>
   {{- end }}
 </header>
 
 {{- with .Content }}
 <div class="post-content photo-intro">{{ . }}</div>
 {{- end }}
-
-{{- /*
-  Photos come from the `photos` list in content/photos/_index.md, in that order.
-  `src` is a file in content/photos/, or "<page path>/<file>" to reuse a photo that
-  already lives in a post bundle (e.g. "posts/laddakh/PXL_....jpg").
-  With no `photos` list, every image in content/photos/ is shown, sorted by file name.
-*/ -}}
-{{- $items := slice -}}
-{{- with .Params.photos -}}
-  {{- range . -}}
-    {{- $src := .src -}}
-    {{- $res := "" -}}
-    {{- $dir := path.Dir $src -}}
-    {{- if eq $dir "." -}}
-      {{- $res = $.Resources.Get $src -}}
-    {{- else -}}
-      {{- with site.GetPage $dir -}}
-        {{- $res = .Resources.Get (path.Base $src) -}}
-      {{- end -}}
-    {{- end -}}
-    {{- if not $res -}}
-      {{- errorf "photos: %q (listed in %s) was not found" $src $.File.Path -}}
-    {{- end -}}
-    {{- $items = $items | append (dict "img" $res "caption" (.caption | default "")) -}}
-  {{- end -}}
-{{- else -}}
-  {{- range sort (.Resources.ByType "image") "Name" -}}
-    {{- $items = $items | append (dict "img" . "caption" "") -}}
-  {{- end -}}
-{{- end -}}
+{{- with .Params.post }}
+{{- with site.GetPage . }}
+<p class="photo-story"><a href="{{ .RelPermalink }}">Read the story: {{ .Title }} →</a></p>
+{{- end }}
+{{- end }}
 
 {{- if $items }}
-<div class="photo-grid">
-  {{- range $items }}
-  {{- $p := partial "process-image.html" (dict "img" .img "widths" (slice 400 800 1200)) }}
-  <figure class="photo-item">
-    <a href="{{ $p.full }}" data-lightbox="gallery"{{ with .caption }} data-caption="{{ . }}"{{ end }}>
-      <img src="{{ $p.src }}" srcset="{{ $p.srcset }}"
-        sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 350px"
-        width="{{ $p.width }}" height="{{ $p.height }}"
-        alt="{{ .caption | default "Photo" }}" loading="lazy" decoding="async">
-    </a>
-    {{- with .caption }}
-    <figcaption>{{ . }}</figcaption>
-    {{- end }}
-  </figure>
-  {{- end }}
-</div>
+{{- if $isIndex }}<h2 class="photo-heading">Selected work</h2>{{ end }}
+{{ partial "photo-grid.html" (dict "items" $items "group" (cond $isIndex "selected" .Section)) }}
 {{- else }}
 <p class="photo-empty">No photos yet.</p>
+{{- end }}
+
+{{- /* Series tiles on the main photos page */}}
+{{- if $isIndex }}
+<h2 class="photo-heading">Series</h2>
+<div class="series-grid">
+  {{- range .Sections.ByWeight }}
+  {{- $series := . }}
+  {{- $count := len (partial "photo-items.html" .) }}
+  {{- $cover := "" }}
+  {{- with .Params.seriesCover }}
+    {{- $cover = partial "resolve-photo.html" (dict "page" $series "src" .) }}
+  {{- else }}
+    {{- with partial "photo-items.html" . }}{{ $cover = (index . 0).img }}{{ end }}
+  {{- end }}
+  <a class="series-tile" href="{{ .RelPermalink }}">
+    {{- with $cover }}
+    {{- $c := .Process "fill 900x600 Smart webp" }}
+    {{- $c2 := .Process "fill 600x400 Smart webp" }}
+    <img src="{{ $c2.RelPermalink }}" srcset="{{ $c2.RelPermalink }} 600w, {{ $c.RelPermalink }} 900w"
+      sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 350px"
+      width="900" height="600" alt="{{ $series.Title }}" loading="lazy" decoding="async">
+    {{- end }}
+    <span class="series-meta">
+      <span class="series-title">{{ .Title }}</span>
+      <span class="series-sub">{{ with .Params.subtitle }}{{ . }} · {{ end }}{{ $count }} photos</span>
+    </span>
+  </a>
+  {{- end }}
+</div>
 {{- end }}
 
 {{- end }}{{/* end main */}}

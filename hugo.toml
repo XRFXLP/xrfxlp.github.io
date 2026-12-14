@@ -4,6 +4,7 @@ title = "Junkyard"
 theme = "PaperMod"
 paginate = 10
 enableEmoji = true
+copyright = "© 2026 Ajay Mishra · Photographs all rights reserved"
 
 [params]
   description = "Thoughts on system science, philosophy, and other random stuff"
@@ -92,7 +93,7 @@ Most of the original ideas are based off from books or talks or blogs. My goal i
   identifier = "photos"
   name = "Photos"
   url = "/photos/"
-  weight = 35
+  weight = 15
 
 [[menu.main]]
   identifier = "about"
