@@ -23,7 +23,7 @@ photos:
   - src: "photos/south-india/2026-05-23-1000043427.jpg"
   - src: "photos/south-india/2026-05-01-1000039418.jpg"
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-21-1000074816.jpg"
-  - src: "photos/vietnam/2026-06-18-1000050482.jpg"
+  - src: "photos/vietnam/2026-06-18-1000050480.jpg"
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-27-1000078913.jpg"
   - src: "photos/spiti/2026-03-23-751-1.jpg"
   - src: "photos/spiti/2026-03-24-dsc04836.jpg"

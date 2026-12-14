@@ -80,7 +80,7 @@ resources:
     title: "Karst at blue hour"
     params:
       camera: "Sony A7 III · 28–200mm · 33mm · f/13 · 1/320s · ISO 5000"
-  - src: "2026-06-18-1000050482.jpg"
+  - src: "2026-06-18-1000050480.jpg"
     title: "Flute player above the valley, Hà Giang"
     params:
       camera: "Sony A7 III · 28–200mm · 45mm · f/9 · 1/1000s · ISO 2500"
