@@ -1,0 +1,4 @@
+{{- /* Lightbox for post images and the photo gallery (no-op on pages without images) */ -}}
+{{- with resources.Get "js/lightbox.js" | minify | fingerprint -}}
+<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+{{- end -}}

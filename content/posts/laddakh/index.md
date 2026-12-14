@@ -3,6 +3,8 @@ title: "Solo in Laddakh"
 date: 2026-03-30T00:00:00+00:00
 summary: "A week of roaming through the remote desert of Laddakh with no itinerary, no bookings, and a bad cold."
 draft: false
+build:
+  publishResources: false
 ---
 
 I was building some anticipation of the journey ahead in the flight from Delhi to Leh, with very little sleep and sudden pangs of being stranded in the remote desert of Laddakh.

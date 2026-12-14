@@ -1,0 +1,41 @@
+{{- /*
+  Resize a page/global image resource into WebP renditions for responsive <img> tags.
+
+  Params (dict):
+    img     the image resource (required)
+    widths  rendition widths in px (default 480 800 1200 1600)
+
+  Returns a dict: src, srcset, width, height, full (URL of a <=2400px version for the lightbox).
+  Hugo re-encodes every rendition, so none of the original EXIF metadata reaches the published site.
+*/ -}}
+{{- $img := .img -}}
+{{- with $img.Meta -}}
+  {{- if gt .Orientation 1 -}}
+    {{- $img = $img.Filter images.AutoOrient -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $widths := .widths | default (slice 480 800 1200 1600) -}}
+{{- $fullW := cond (gt $img.Width 2400) 2400 $img.Width -}}
+{{- $full := $img.Process (printf "resize %dx webp" $fullW) -}}
+
+{{- $src := $full -}}
+{{- $srcset := slice -}}
+{{- range $widths -}}
+  {{- if lt . $fullW -}}
+    {{- $r := $img.Process (printf "resize %dx webp" .) -}}
+    {{- $srcset = $srcset | append (printf "%s %dw" $r.RelPermalink $r.Width) -}}
+    {{- if le . 1200 -}}
+      {{- $src = $r -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $srcset = $srcset | append (printf "%s %dw" $full.RelPermalink $full.Width) -}}
+
+{{- return dict
+  "src" $src.RelPermalink
+  "srcset" (delimit $srcset ", ")
+  "width" $full.Width
+  "height" $full.Height
+  "full" $full.RelPermalink
+-}}

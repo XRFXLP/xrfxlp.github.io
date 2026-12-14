@@ -1,0 +1,43 @@
+{{- /*
+  Markdown image hook. Overrides PaperMod's: raster images that live next to the post
+  (or in assets/) are served as resized WebP renditions with srcset, wrapped in a link
+  that opens the lightbox. Anything else (remote URLs, SVG, GIF) falls through to
+  PaperMod's original behaviour below.
+*/ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $img := "" -}}
+{{- if not $u.IsAbs -}}
+  {{- $path := strings.TrimPrefix "./" $u.Path -}}
+  {{- $img = or (.PageInner.Resources.Get $path) (resources.Get $path) -}}
+{{- end -}}
+
+{{- if and $img (in (slice "jpeg" "png" "webp" "tiff" "bmp") $img.MediaType.SubType) -}}
+  {{- $p := partial "process-image.html" (dict "img" $img) -}}
+  <a href="{{ $p.full }}" data-lightbox="post"{{ with .Text }} data-caption="{{ . }}"{{ end }}>
+    {{- /**/ -}}
+    <img src="{{ $p.src }}" srcset="{{ $p.srcset }}" sizes="(max-width: 1100px) 100vw, 1040px"
+      width="{{ $p.width }}" height="{{ $p.height }}" alt="{{ .Text }}"
+      {{- with .Title }} title="{{ . }}"{{ end }} loading="lazy" decoding="async">
+    {{- /**/ -}}
+  </a>
+{{- else -}}
+  {{- /* PaperMod's original hook */ -}}
+  {{- $src := $u.String -}}
+  {{- with $img -}}
+    {{- $src = .RelPermalink -}}
+    {{- with $u.RawQuery -}}
+      {{- $src = printf "%s?%s" $src . -}}
+    {{- end -}}
+    {{- with $u.Fragment -}}
+      {{- $src = printf "%s#%s" $src . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $attributes := merge .Attributes (dict "alt" .Text "src" $src "title" (.Title | transform.HTMLEscape) "loading" "lazy") -}}
+  <img
+    {{- range $k, $v := $attributes -}}
+      {{- if $v -}}
+        {{- printf " %s=%q" $k $v | safeHTMLAttr -}}
+      {{- end -}}
+    {{- end -}}>
+{{- end -}}
+{{- /**/ -}}

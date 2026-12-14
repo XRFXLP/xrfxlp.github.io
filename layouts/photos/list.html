@@ -1,0 +1,65 @@
+{{- define "main" }}
+
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}
+  <div class="post-description">{{ . }}</div>
+  {{- end }}
+</header>
+
+{{- with .Content }}
+<div class="post-content photo-intro">{{ . }}</div>
+{{- end }}
+
+{{- /*
+  Photos come from the `photos` list in content/photos/_index.md, in that order.
+  `src` is a file in content/photos/, or "<page path>/<file>" to reuse a photo that
+  already lives in a post bundle (e.g. "posts/laddakh/PXL_....jpg").
+  With no `photos` list, every image in content/photos/ is shown, sorted by file name.
+*/ -}}
+{{- $items := slice -}}
+{{- with .Params.photos -}}
+  {{- range . -}}
+    {{- $src := .src -}}
+    {{- $res := "" -}}
+    {{- $dir := path.Dir $src -}}
+    {{- if eq $dir "." -}}
+      {{- $res = $.Resources.Get $src -}}
+    {{- else -}}
+      {{- with site.GetPage $dir -}}
+        {{- $res = .Resources.Get (path.Base $src) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if not $res -}}
+      {{- errorf "photos: %q (listed in %s) was not found" $src $.File.Path -}}
+    {{- end -}}
+    {{- $items = $items | append (dict "img" $res "caption" (.caption | default "")) -}}
+  {{- end -}}
+{{- else -}}
+  {{- range sort (.Resources.ByType "image") "Name" -}}
+    {{- $items = $items | append (dict "img" . "caption" "") -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if $items }}
+<div class="photo-grid">
+  {{- range $items }}
+  {{- $p := partial "process-image.html" (dict "img" .img "widths" (slice 400 800 1200)) }}
+  <figure class="photo-item">
+    <a href="{{ $p.full }}" data-lightbox="gallery"{{ with .caption }} data-caption="{{ . }}"{{ end }}>
+      <img src="{{ $p.src }}" srcset="{{ $p.srcset }}"
+        sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 350px"
+        width="{{ $p.width }}" height="{{ $p.height }}"
+        alt="{{ .caption | default "Photo" }}" loading="lazy" decoding="async">
+    </a>
+    {{- with .caption }}
+    <figcaption>{{ . }}</figcaption>
+    {{- end }}
+  </figure>
+  {{- end }}
+</div>
+{{- else }}
+<p class="photo-empty">No photos yet.</p>
+{{- end }}
+
+{{- end }}{{/* end main */}}
