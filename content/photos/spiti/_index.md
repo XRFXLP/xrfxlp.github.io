@@ -28,10 +28,6 @@ resources:
     title: "Village on the cliffs at last light"
     params:
       camera: "Sony A7 III · 28–200mm · 39mm · f/11 · 1/3200s · ISO 5000"
-  - src: "2026-03-22-466.jpg"
-    title: "Monastery on the ridge"
-    params:
-      camera: "Sony A7 III · 28–200mm · 81mm · f/11 · 1/3200s · ISO 5000"
   - src: "2026-03-23-dsc04675.jpg"
     title: "A local, in the snow"
     params:
@@ -76,10 +72,6 @@ resources:
     title: "A village through the cave window"
     params:
       camera: "Sony A7 III · 28–200mm · 28mm · f/11 · 1/1000s · ISO 640"
-  - src: "2026-03-21-dsc04353.jpg"
-    title: "Temple roof below the snow peaks"
-    params:
-      camera: "Sony A7 III · 28–200mm · 152mm · f/10 · 1/1250s · ISO 250"
   - src: "2026-03-23-dsc04707.jpg"
     title: "Earth pillars"
     params:

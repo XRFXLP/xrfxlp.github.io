@@ -124,10 +124,6 @@ resources:
     title: "Hoysala temple tower"
     params:
       camera: "Sony A7 III · 28–200mm · 28mm · f/8 · 1/800s · ISO 250"
-  - src: "2026-01-25-dsc03670.jpg"
-    title: "In the golden grass"
-    params:
-      camera: "Sony A7 III · 28–200mm · 28mm · f/5 · 1/400s · ISO 50"
   - src: "2026-01-25-dsc03692.jpg"
     title: "Wind turbine, from below"
     params:
