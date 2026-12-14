@@ -1,6 +1,6 @@
 ---
 title: "South India"
-subtitle: "2026"
+subtitle: "2025 – 2026"
 weight: 50
 seriesCover: "2026-05-01-1000039418.jpg"
 build:
@@ -168,6 +168,10 @@ resources:
     title: "Sunset through the reeds"
     params:
       camera: "Sony A7 III · 28–200mm · 56mm · f/4 · 1/8000s · ISO 250"
+  - src: "2025-02-02-pxl-20250202-035448095.jpg"
+    title: "Tea estate above the lake, Munnar"
+    params:
+      camera: "Pixel 7 Pro · 13mm · f/2.2 · 1/8000s · ISO 49"
 ---
 
 Closer to home, between the longer trips.

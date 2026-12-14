@@ -2,7 +2,7 @@
 title: "Kazakhstan & Kyrgyzstan"
 subtitle: "September 2026"
 weight: 20
-seriesCover: "2026-09-28-dsc08368.jpg"
+seriesCover: "2026-09-28-1000079353.jpg"
 build:
   publishResources: false
 # Captions and camera settings for each photo. Without a `photos:` list the page
@@ -80,10 +80,6 @@ resources:
     title: "Yurts at dusk"
     params:
       camera: "Sony A7 III · 28–200mm · 55mm · f/13 · 1/160s · ISO 2500"
-  - src: "2026-09-28-dsc08368.jpg"
-    title: "The lake mirroring the snow range"
-    params:
-      camera: "Sony A7 III · 28–200mm · 28mm · f/13 · 1/160s · ISO 125"
   - src: "2026-09-28-1000079390-1.jpg"
     title: "Valley and stream"
     params:
@@ -96,6 +92,10 @@ resources:
     title: "Two bikes before the snow range"
     params:
       camera: "Sony A7 III · 28–200mm · 30mm · f/13 · 1/200s · ISO 125"
+  - src: "2026-09-28-1000079353.jpg"
+    title: "The lake mirroring the snow range"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/13 · 1/200s · ISO 125"
 ---
 
 Canyons, alpine lakes, open steppe and yurt camps.

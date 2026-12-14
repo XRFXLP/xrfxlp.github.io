@@ -8,11 +8,13 @@ ShowBreadCrumbs: false
 # and list it here if it belongs in Selected work. Strip GPS first. Ladakh photos
 # carry their caption and camera here, as that series has no `resources:` list.
 photos:
-  - src: "photos/kazakhstan-kyrgyzstan/2026-09-28-dsc08368.jpg"
+  - src: "photos/kazakhstan-kyrgyzstan/2026-09-28-1000079353.jpg"
   - src: "photos/spiti/2026-03-25-dsc05098.jpg"
   - src: "photos/spiti/2026-03-23-2802.jpg"
   - src: "photos/south-india/2026-08-15-1000061949.jpg"
   - src: "photos/vietnam/2026-06-17-dsc06436-1.jpg"
+  - src: "photos/south-india/2025-02-02-pxl-20250202-035448095.jpg"
+  - src: "photos/vietnam/2026-06-16-dsc06270-3.jpg"
   - src: "photos/ladakh/2025-09-13-pxl-20250913-070957656.jpg"
     caption: "Prayer flags and snow, Khardung La"
     camera: "Pixel 7 Pro · 24mm · f/1.85 · 1/4525s · ISO 44"
@@ -44,6 +46,20 @@ photos:
   - src: "photos/south-india/2026-02-07-dsc03965.jpg"
   - src: "photos/uzbekistan/2026-10-01-dsc09017.jpg"
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-24-dsc07940.jpg"
+  - src: "photos/vietnam/2026-06-16-img-20260616-200841.jpg"
+  - src: "photos/spiti/2026-03-22-425.jpg"
+  - src: "photos/kazakhstan-kyrgyzstan/2026-09-25-1000077676.jpg"
+  - src: "photos/south-india/2026-05-09-img20260509130719.jpg"
+  - src: "photos/uzbekistan/2026-10-01-dsc09014-1.jpg"
+  - src: "photos/vietnam/2026-06-17-1000049400.jpg"
+  - src: "photos/spiti/2026-03-24-dsc05060.jpg"
+  - src: "photos/kazakhstan-kyrgyzstan/2026-09-26-1000078371.jpg"
+  - src: "photos/south-india/2026-11-29-1000097294-1-1.jpg"
+  - src: "photos/uzbekistan/2026-09-29-dsc08423.jpg"
+  - src: "photos/vietnam/2026-06-20-1000051296.jpg"
+  - src: "photos/kazakhstan-kyrgyzstan/2026-09-27-1000079405.jpg"
+  - src: "photos/south-india/2026-05-24-1000043802.jpg"
+  - src: "photos/south-india/2026-11-15-1000093828.jpg"
 ---
 
 Selected work, mostly shot on a Sony A7 III from the saddle of a motorcycle. More on [Unsplash](https://unsplash.com/@xrfxlp).

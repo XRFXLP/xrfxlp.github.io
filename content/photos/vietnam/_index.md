@@ -92,6 +92,10 @@ resources:
     title: "Cat on the wall, Hà Giang"
     params:
       camera: "OnePlus 13 · 23mm · f/1.6 · 1/68s · ISO 1250"
+  - src: "2026-06-16-dsc06270-3.jpg"
+    title: "The valley road, Hà Giang"
+    params:
+      camera: "Sony A7 III · 28–200mm · 29mm · f/10 · 1/640s · ISO 2500"
 ---
 
 Hanoi, the Hà Giang loop in the far north, and the karst around Ninh Bình.
