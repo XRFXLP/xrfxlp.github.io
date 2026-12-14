@@ -2,3 +2,7 @@
 {{- with resources.Get "js/lightbox.js" | minify | fingerprint -}}
 <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
 {{- end -}}
+{{- /* Even photo rows on the photos pages */ -}}
+{{- with resources.Get "js/photo-rows.js" | minify | fingerprint -}}
+<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+{{- end -}}

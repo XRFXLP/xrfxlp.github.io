@@ -13,7 +13,7 @@
       {{- with .caption }} data-caption="{{ . }}"{{ end }}
       {{- with .camera }} data-camera="{{ . }}"{{ end }}>
       <img src="{{ $p.src }}" srcset="{{ $p.srcset }}"
-        sizes="(max-width: 560px) 100vw, {{ printf "%.0f" (mul $r 300) }}px"
+        sizes="(max-width: 560px) 100vw, {{ printf "%.0f" (mul $r 480) }}px"
         width="{{ $p.width }}" height="{{ $p.height }}"
         alt="{{ .caption | default "Photo" }}" loading="lazy" decoding="async">
     </a>

@@ -238,6 +238,11 @@ input:-webkit-autofill:focus {
   gap: 14px 10px;
 }
 
+/* Photo pages get a wider column so the photos are big enough to see */
+.main:has(.photo-grid) {
+  max-width: calc(1400px + var(--gap) * 2);
+}
+
 .photo-grid::after {
   content: "";
   flex-grow: 999999;
@@ -247,7 +252,7 @@ input:-webkit-autofill:focus {
   min-width: 0;
   margin: 0;
   flex-grow: calc(var(--r, 1.5) * 100);
-  flex-basis: calc(var(--r, 1.5) * 240px);
+  flex-basis: calc(var(--r, 1.5) * 380px);
 }
 
 @media (max-width: 560px) {
