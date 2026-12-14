@@ -75,6 +75,6 @@ photos:
   - src: "photos/spiti/2026-03-24-pict-20260324-154700.jpg"
 ---
 
-Motorcycle travel and landscape photography from the Himalaya, Central Asia, Vietnam and South India, shot mostly on a Sony A7 III from the saddle.
+Photos from motorcycle trips through the Himalaya, Central Asia, Vietnam and South India, mostly on a Sony A7 III.
 
-For prints or licensing, message me on [Instagram](https://instagram.com/xrfxlp). More of my work is on [Unsplash](https://unsplash.com/@xrfxlp).
+For prints or licensing, message me on [Instagram](https://instagram.com/xrfxlp). More on [Unsplash](https://unsplash.com/@xrfxlp).

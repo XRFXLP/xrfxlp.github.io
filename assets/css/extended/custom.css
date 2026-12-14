@@ -629,3 +629,11 @@ html:has(.photo-grid) {
   --theme: #0d0d0d !important;
   background: #0d0d0d !important;
 }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
