@@ -6,7 +6,11 @@
   {{- if not $isIndex }}
   <div class="photo-back"><a href="{{ "photos/" | relURL }}">← All photos</a></div>
   {{- end }}
+  {{- if $isIndex }}
+  <h1 class="photo-name">Photography</h1>
+  {{- else }}
   <h1>{{ .Title }}</h1>
+  {{- end }}
   {{- with .Params.subtitle }}
   <div class="photo-subtitle">{{ . }} · {{ len $items }} photos</div>
   {{- end }}

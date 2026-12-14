@@ -525,3 +525,108 @@ html:has(dialog.lightbox[open]) {
   margin-top: 10px;
   font-size: 0.9rem;
 }
+
+/* ---------- Photo pages: gallery presentation ----------
+   Neutral near-black background, photos edge to edge with no frames, captions only in
+   the lightbox, plain sans-serif type. Scoped to pages that have a photo grid. */
+[data-theme] body:has(.photo-grid),
+[data-theme] body.list:has(.photo-grid) {
+  --theme: #0d0d0d;
+  --entry: #161616;
+  --border: #262626;
+  --tertiary: #262626;
+  background: #0d0d0d !important;
+}
+
+body:has(.photo-grid) header.header,
+body:has(.photo-grid) .nav {
+  background: #0d0d0d !important;
+}
+
+body:has(.photo-grid) .logo a {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #f2f2f2;
+}
+
+body:has(.photo-grid) .page-header h1,
+body:has(.photo-grid) .photo-heading {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  color: #f2f2f2;
+}
+
+body:has(.photo-grid) .page-header h1 {
+  font-size: 2.4rem;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+}
+
+body:has(.photo-grid) .photo-heading {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #9a9a9a;
+  margin: 48px 0 16px;
+}
+
+body:has(.photo-grid) .photo-intro {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  color: #bdbdbd;
+  max-width: 62ch;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+body:has(.photo-grid) .photo-intro a,
+body:has(.photo-grid) .photo-back a,
+body:has(.photo-grid) .photo-story a {
+  color: #f2f2f2;
+  text-decoration-color: rgba(242, 242, 242, 0.35);
+}
+
+body:has(.photo-grid) .photo-subtitle {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  color: #9a9a9a;
+  letter-spacing: 0.04em;
+}
+
+.photo-grid { gap: 8px; }
+
+.photo-item a {
+  border: 0;
+  border-radius: 0;
+}
+
+/* Captions and camera settings show in the lightbox instead */
+.photo-item figcaption { display: none; }
+
+.series-tile {
+  border: 0;
+  border-radius: 0;
+  background: #1a1a1a;
+}
+
+body:has(.photo-grid) .series-meta {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+body:has(.photo-grid) .footer {
+  color: #7a7a7a;
+}
+
+body:has(.photo-grid) .series-title {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+body:has(.photo-grid) .series-meta {
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+}
+
+html:has(.photo-grid) {
+  --theme: #0d0d0d !important;
+  background: #0d0d0d !important;
+}

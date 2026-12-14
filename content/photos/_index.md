@@ -1,5 +1,5 @@
 ---
-title: "Photos"
+title: "Photography"
 summary: "Selected photographs and photo series"
 ShowBreadCrumbs: false
 # Selected work, in this order. Each entry points at a photo in one of the series
@@ -79,4 +79,6 @@ photos:
   - src: "photos/spiti/2026-03-24-pict-20260324-154700.jpg"
 ---
 
-Selected work, mostly shot on a Sony A7 III from the saddle of a motorcycle. More on [Unsplash](https://unsplash.com/@xrfxlp).
+Motorcycle travel and landscape photography from the Himalaya, Central Asia, Vietnam and South India, shot mostly on a Sony A7 III from the saddle.
+
+For prints or licensing, message me on [Instagram](https://instagram.com/xrfxlp). More of my work is on [Unsplash](https://unsplash.com/@xrfxlp).

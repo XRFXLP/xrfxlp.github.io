@@ -6,7 +6,7 @@
   if (!grids.length) return;
 
   var TARGET = 380;   // preferred row height in px
-  var GAP = 10;       // must match the column gap in custom.css
+  var GAP = 8;        // must match the gap in custom.css
 
   function layout(grid) {
     var items = Array.prototype.slice.call(grid.querySelectorAll('.photo-item'));
