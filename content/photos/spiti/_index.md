@@ -12,10 +12,10 @@ resources:
     title: "A snow peak above the clouds"
     params:
       camera: "Sony A7 III · 28–200mm · 104mm · f/10 · 1/1250s · ISO 250"
-  - src: "2026-03-21-dsc04363.jpg"
-    title: "Monastery beneath the snow peaks"
+  - src: "2026-03-21-dsc04354.jpg"
+    title: "Temple spire below the snow peaks"
     params:
-      camera: "Sony A7 III · 28–200mm · 62mm · f/10 · 1/1250s · ISO 250"
+      camera: "Sony A7 III · 28–200mm · 168mm · f/10 · 1/1250s · ISO 250"
   - src: "2026-03-22-425.jpg"
     title: "Frozen waterfall"
     params:
@@ -100,6 +100,10 @@ resources:
     title: "Riding the snow track"
     params:
       camera: "Sony A7 III · 28–200mm · 28mm · f/16 · 1/1250s · ISO 250"
+  - src: "2026-03-25-dsc05151.jpg"
+    title: "Carrying a load through the snow"
+    params:
+      camera: "Sony A7 III · 28–200mm · 105mm · f/10 · 1/640s · ISO 100"
 ---
 
 Snowbound valleys, monasteries and blue sheep, on the motorcycle in March.

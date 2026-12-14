@@ -49,7 +49,7 @@ resources:
     params:
       camera: "Sony A7 III · 28–200mm · 200mm · f/14 · 1/1000s · ISO 400"
   - src: "2026-08-30-dsc07183.jpg"
-    title: "Cave temple"
+    title: "Cave temple, Badami"
     params:
       camera: "Sony A7 III · 28–200mm · 28mm · f/3.5 · 1/640s · ISO 250"
   - src: "2026-09-12-dsc07281.jpg"
@@ -104,6 +104,10 @@ resources:
     title: "Palms over the paddy"
     params:
       camera: "Sony A7 III · 28–200mm · 31mm · f/8 · 1/1000s · ISO 640"
+  - src: "2026-08-29-1000068178.jpg"
+    title: "Palms leaning into the monsoon wind, Hampi"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/8 · 1/250s · ISO 125"
   - src: "2026-01-17-dsc03313.jpg"
     title: "Arch over the backwaters, Shettihalli church"
     params:
@@ -177,7 +181,7 @@ resources:
     params:
       camera: "Sony A7 III · 28–200mm · 28mm · f/10 · 1/1250s · ISO 800"
   - src: "2026-08-30-dsc07202.jpg"
-    title: "Lizard on red rock"
+    title: "Monkey at the Badami caves"
     params:
       camera: "Sony A7 III · 28–200mm · 116mm · f/5.6 · 1/320s · ISO 250"
   - src: "2026-11-01-dsc09145.jpg"
