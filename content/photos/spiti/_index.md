@@ -2,7 +2,7 @@
 title: "Spiti"
 subtitle: "March 2026"
 weight: 40
-seriesCover: "2026-03-23-dsc04675.jpg"
+seriesCover: "2026-03-25-1000026543-1.jpg"
 build:
   publishResources: false
 # Captions and camera settings for each photo. Without a `photos:` list the page

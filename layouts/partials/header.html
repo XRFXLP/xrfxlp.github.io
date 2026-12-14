@@ -4,7 +4,7 @@
             {{- $label_text := (site.Params.label.text | default site.Title) }}
             {{- $label_url := "" | absLangURL }}
             {{- /* Photo pages carry the photographer's name instead of the blog title */}}
-            {{- if eq .Section "photos" }}{{ $label_text = "Ajay Mishra" }}{{ $label_url = "photos/" | absLangURL }}{{ end }}
+            {{- if or .IsHome (eq .Section "photos") }}{{ $label_text = "Ajay Mishra" }}{{ end }}
             {{- if site.Title }}
             <a href="{{ $label_url }}" accesskey="h" title="{{ $label_text }} (Alt + H)">
                 {{- if site.Params.label.icon }}

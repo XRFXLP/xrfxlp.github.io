@@ -1,5 +1,7 @@
 ---
 title: "Photography"
+build:
+  render: never  # the home page shows this gallery; /photos/ redirects there
 summary: "Selected photographs and photo series"
 ShowBreadCrumbs: false
 # Selected work, in this order. Each entry points at a photo in one of the series

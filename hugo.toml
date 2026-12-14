@@ -90,12 +90,6 @@ Most of the original ideas are based off from books or talks or blogs. My goal i
   weight = 30
 
 [[menu.main]]
-  identifier = "photos"
-  name = "Photos"
-  url = "/photos/"
-  weight = 15
-
-[[menu.main]]
   identifier = "about"
   name = "About"
   url = "/about/"

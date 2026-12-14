@@ -1,0 +1,63 @@
+{{- $items := partial "photo-items.html" . }}
+{{- $isIndex := gt (len .Sections) 0 }}
+
+<header class="page-header">
+  {{- if not $isIndex }}
+  <div class="photo-back"><a href="{{ "" | relURL }}">← All photos</a></div>
+  {{- end }}
+  {{- if $isIndex }}
+  <h1 class="photo-name">Photography</h1>
+  {{- else }}
+  <h1>{{ .Title }}</h1>
+  {{- end }}
+  {{- with .Params.subtitle }}
+  <div class="photo-subtitle">{{ . }} · {{ len $items }} photos</div>
+  {{- end }}
+</header>
+
+{{- with .Content }}
+<div class="post-content photo-intro">{{ . }}</div>
+{{- end }}
+{{- with .Params.post }}
+{{- with site.GetPage . }}
+<p class="photo-story"><a href="{{ .RelPermalink }}">Read the story: {{ .Title }} →</a></p>
+{{- end }}
+{{- end }}
+
+{{- if $items }}
+{{- if $isIndex }}<h2 class="photo-heading">Selected work</h2>{{ end }}
+{{ partial "photo-grid.html" (dict "items" $items "group" (cond $isIndex "selected" .Section)) }}
+{{- else }}
+<p class="photo-empty">No photos yet.</p>
+{{- end }}
+
+{{- /* Series tiles on the main photos page */}}
+{{- if $isIndex }}
+<h2 class="photo-heading">Series</h2>
+<div class="series-grid">
+  {{- range .Sections.ByWeight }}
+  {{- $series := . }}
+  {{- $count := len (partial "photo-items.html" .) }}
+  {{- $cover := "" }}
+  {{- with .Params.seriesCover }}
+    {{- $cover = partial "resolve-photo.html" (dict "page" $series "src" .) }}
+  {{- else }}
+    {{- with partial "photo-items.html" . }}{{ $cover = (index . 0).img }}{{ end }}
+  {{- end }}
+  <a class="series-tile" href="{{ .RelPermalink }}">
+    {{- with $cover }}
+    {{- $c := .Process "fill 900x600 Smart webp" }}
+    {{- $c2 := .Process "fill 600x400 Smart webp" }}
+    <img src="{{ $c2.RelPermalink }}" srcset="{{ $c2.RelPermalink }} 600w, {{ $c.RelPermalink }} 900w"
+      sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 350px"
+      width="900" height="600" alt="{{ $series.Title }}" loading="lazy" decoding="async">
+    {{- end }}
+    <span class="series-meta">
+      <span class="series-title">{{ .Title }}</span>
+      <span class="series-sub">{{ with .Params.subtitle }}{{ . }} · {{ end }}{{ $count }} photos</span>
+    </span>
+  </a>
+  {{- end }}
+</div>
+{{- end }}
+
