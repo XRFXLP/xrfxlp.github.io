@@ -64,6 +64,10 @@ resources:
     title: "A tree in the fog"
     params:
       camera: "Sony A7 III · 28–200mm · 55mm · f/4.5 · 1/800s · ISO 125"
+  - src: "2026-06-18-dsc06583.jpg"
+    title: "Riders on the switchbacks, Hà Giang"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/9 · 1/1000s · ISO 1250"
   - src: "2026-06-20-dsc06628.jpg"
     title: "Boats on the river, Ninh Bình"
     params:
