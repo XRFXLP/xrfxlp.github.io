@@ -80,6 +80,18 @@ resources:
     title: "Snow valley and river"
     params:
       camera: "Sony A7 III · 28–200mm · 28mm · f/16 · 1/1000s · ISO 500"
+  - src: "2026-03-23-751-1.jpg"
+    title: "A village through the cave window"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/11 · 1/1000s · ISO 640"
+  - src: "2026-03-25-dsc05098.jpg"
+    title: "Riding the snow track"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/16 · 1/1250s · ISO 250"
+  - src: "2026-03-21-dsc04353.jpg"
+    title: "Temple roof below the snow peaks"
+    params:
+      camera: "Sony A7 III · 28–200mm · 152mm · f/10 · 1/1250s · ISO 250"
 ---
 
 Snowbound valleys, monasteries and blue sheep, on the motorcycle in March.

@@ -88,6 +88,86 @@ resources:
     title: "Marigold field"
     params:
       camera: "OnePlus 13 · 29mm · f/1.6 · 1/4300s · ISO 50"
+  - src: "2026-04-25-1000038324.jpg"
+    title: "Dirt road and grazing cattle"
+    params:
+      camera: "Sony A7 III · 28–200mm · 49mm · f/10 · 1/2000s · ISO 800"
+  - src: "2026-04-25-1000038458.jpg"
+    title: "Parked among the cattle"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/16 · 1/2000s · ISO 1250"
+  - src: "2026-05-09-img20260509130719.jpg"
+    title: "Flame trees over the road"
+    params:
+      camera: "OnePlus 13 · 23mm · f/1.6 · 1/5600s · ISO 50"
+  - src: "2026-05-23-1000043427.jpg"
+    title: "Sunset by the sea"
+    params:
+      camera: "Sony A7 III · 28–200mm · 45mm · f/10 · 1/1250s · ISO 640"
+  - src: "2026-08-15-1000061949.jpg"
+    title: "Above the reservoir"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/10 · 1/1250s · ISO 800"
+  - src: "2026-08-29-dsc07119.jpg"
+    title: "Palms over the paddy"
+    params:
+      camera: "Sony A7 III · 28–200mm · 31mm · f/8 · 1/1000s · ISO 640"
+  - src: "2026-12-13-dsc09496.jpg"
+    title: "Red earth"
+    params:
+      camera: "Sony A7 III · 28–200mm · 37mm · f/8 · 1/200s · ISO 100"
+  - src: "2026-01-17-dsc03313.jpg"
+    title: "Arch over the backwaters, Shettihalli church"
+    params:
+      camera: "Sony A7 III · 28–200mm · 48mm · f/6.3 · 1/640s · ISO 80"
+  - src: "2026-01-17-dsc03331.jpg"
+    title: "Shettihalli church, standing in the water"
+    params:
+      camera: "Sony A7 III · 28–200mm · 37mm · f/8 · 1/8000s · ISO 1250"
+  - src: "2026-01-17-dsc03355.jpg"
+    title: "Parked by the backwaters"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/9 · 1/8000s · ISO 640"
+  - src: "2026-01-18-dsc03564.jpg"
+    title: "Hoysala temple tower"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/8 · 1/800s · ISO 250"
+  - src: "2026-01-25-dsc03670.jpg"
+    title: "In the golden grass"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/5 · 1/400s · ISO 50"
+  - src: "2026-01-25-dsc03692.jpg"
+    title: "Wind turbine, from below"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/4.5 · 1/1000s · ISO 50"
+  - src: "2026-01-25-dsc03762.jpg"
+    title: "Under the wind turbines"
+    params:
+      camera: "Sony A7 III · 28–200mm · 37mm · f/10 · 1/1250s · ISO 320"
+  - src: "2026-01-31-dsc03817.jpg"
+    title: "Monastery gate, in the mirror"
+    params:
+      camera: "Sony A7 III · 28–200mm · 49mm · f/6.3 · 1/1250s · ISO 125"
+  - src: "2026-02-07-dsc03933.jpg"
+    title: "Islands in the reservoir"
+    params:
+      camera: "Sony A7 III · 28–200mm · 94mm · f/7.1 · 1/320s · ISO 64"
+  - src: "2026-02-07-dsc03965.jpg"
+    title: "Balanced rock"
+    params:
+      camera: "Sony A7 III · 28–200mm · 130mm · f/7.1 · 1/320s · ISO 50"
+  - src: "2026-02-08-dsc04063.jpg"
+    title: "Water over the weir"
+    params:
+      camera: "Sony A7 III · 28–200mm · 87mm · f/5.6 · 1/1000s · ISO 50"
+  - src: "2026-02-08-dsc04075.jpg"
+    title: "Parked by the river"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/5.6 · 1/2500s · ISO 100"
+  - src: "2026-02-22-dsc04141.jpg"
+    title: "Sunset through the reeds"
+    params:
+      camera: "Sony A7 III · 28–200mm · 56mm · f/4 · 1/8000s · ISO 250"
 ---
 
 Closer to home, between the longer trips.

@@ -88,6 +88,14 @@ resources:
     title: "Valley and stream"
     params:
       camera: "Sony A7 III · 28–200mm · 36mm · f/13 · 1/200s · ISO 125"
+  - src: "2026-09-21-dsc07626.jpg"
+    title: "Two bikes in the autumn valley"
+    params:
+      camera: "Sony A7 III · 28–200mm · 31mm · f/13 · 1/320s · ISO 320"
+  - src: "2026-09-28-dsc08380.jpg"
+    title: "Two bikes before the snow range"
+    params:
+      camera: "Sony A7 III · 28–200mm · 30mm · f/13 · 1/200s · ISO 125"
 ---
 
 Canyons, alpine lakes, open steppe and yurt camps.

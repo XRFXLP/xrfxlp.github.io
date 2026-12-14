@@ -61,7 +61,7 @@ resources:
     params:
       camera: "Sony A7 III · 28–200mm · 34mm · f/4 · 4s · ISO 10000"
   - src: "2026-06-17-dsc06436-1.jpg"
-    title: "Jade river in the canyon"
+    title: "Nho Quế River from Mã Pì Lèng Pass, Hà Giang"
     params:
       camera: "Sony A7 III · 28–200mm · 47mm · f/7.1 · 1/1250s · ISO 2500"
   - src: "2026-06-18-dsc06524.jpg"
@@ -84,6 +84,14 @@ resources:
     title: "Karst at blue hour"
     params:
       camera: "Sony A7 III · 28–200mm · 33mm · f/13 · 1/320s · ISO 5000"
+  - src: "2026-06-18-1000050482.jpg"
+    title: "Flute player above the valley, Hà Giang"
+    params:
+      camera: "Sony A7 III · 28–200mm · 45mm · f/9 · 1/1000s · ISO 2500"
+  - src: "2026-06-16-img-20260616-200841.jpg"
+    title: "Cat on the wall, Hà Giang"
+    params:
+      camera: "OnePlus 13 · 23mm · f/1.6 · 1/68s · ISO 1250"
 ---
 
-Hanoi, the mountain loops of the far north, and the karst around Ninh Bình.
+Hanoi, the Hà Giang loop in the far north, and the karst around Ninh Bình.
