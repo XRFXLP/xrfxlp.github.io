@@ -41,7 +41,7 @@ photos:
     caption: "Parked on the shore of Pangong Tso"
     camera: "Pixel 7 Pro · 24mm · f/1.85 · 1/2833s · ISO 51"
   - src: "2025-09-16-pxl-20250916-051604706-mp.jpg"
-    caption: "A turquoise lake below the snow peaks"
+    caption: "A turquoise lake on the road from Pangong to Hanle"
     camera: "Pixel 7 Pro · 24mm · f/1.85 · 1/4717s · ISO 45"
   - src: "2025-09-16-pxl-20250916-052004520.jpg"
     caption: "The same lake, in the mirror"
