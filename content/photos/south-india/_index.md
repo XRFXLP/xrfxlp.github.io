@@ -36,10 +36,6 @@ resources:
     title: "Between the white walls"
     params:
       camera: ""
-  - src: "2026-05-24-1000043802.jpg"
-    title: "Limestone pinnacles"
-    params:
-      camera: "Sony A7 III · 28–200mm · 28mm · f/5.6 · 1/400s · ISO 320"
   - src: "2026-07-25-1000056484.jpg"
     title: "Painted stork"
     params:
@@ -104,18 +100,10 @@ resources:
     title: "Sunset by the sea"
     params:
       camera: "Sony A7 III · 28–200mm · 45mm · f/10 · 1/1250s · ISO 640"
-  - src: "2026-08-15-1000061949.jpg"
-    title: "Above the reservoir"
-    params:
-      camera: "Sony A7 III · 28–200mm · 28mm · f/10 · 1/1250s · ISO 800"
   - src: "2026-08-29-dsc07119.jpg"
     title: "Palms over the paddy"
     params:
       camera: "Sony A7 III · 28–200mm · 31mm · f/8 · 1/1000s · ISO 640"
-  - src: "2026-12-13-dsc09496.jpg"
-    title: "Red earth"
-    params:
-      camera: "Sony A7 III · 28–200mm · 37mm · f/8 · 1/200s · ISO 100"
   - src: "2026-01-17-dsc03313.jpg"
     title: "Arch over the backwaters, Shettihalli church"
     params:
@@ -140,10 +128,6 @@ resources:
     title: "Wind turbine, from below"
     params:
       camera: "Sony A7 III · 28–200mm · 28mm · f/4.5 · 1/1000s · ISO 50"
-  - src: "2026-01-25-dsc03762.jpg"
-    title: "Under the wind turbines"
-    params:
-      camera: "Sony A7 III · 28–200mm · 37mm · f/10 · 1/1250s · ISO 320"
   - src: "2026-01-31-dsc03817.jpg"
     title: "Monastery gate, in the mirror"
     params:
@@ -172,6 +156,46 @@ resources:
     title: "Tea estate above the lake, Munnar"
     params:
       camera: "Pixel 7 Pro · 13mm · f/2.2 · 1/8000s · ISO 49"
+  - src: "2026-05-24-1000043810-2.jpg"
+    title: "Limestone pinnacles"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/8 · 1/400s · ISO 500"
+  - src: "2026-08-16-1000062314.jpg"
+    title: "Tea hills"
+    params:
+      camera: "Sony A7 III · 28–200mm · 200mm · f/11 · 1/1250s · ISO 1000"
+  - src: "2026-08-16-1000062344.jpg"
+    title: "Tea gardens below the peaks"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/11 · 1/500s · ISO 500"
+  - src: "2026-11-15-1000093764.jpg"
+    title: "Road through the tea estate"
+    params:
+      camera: "Sony A7 III · 28–200mm · 116mm · f/11 · 1/200s · ISO 160"
+  - src: "2026-08-15-dsc06802-2.jpg"
+    title: "Above the reservoir"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/10 · 1/1250s · ISO 800"
+  - src: "2026-08-30-dsc07202.jpg"
+    title: "Lizard on red rock"
+    params:
+      camera: "Sony A7 III · 28–200mm · 116mm · f/5.6 · 1/320s · ISO 250"
+  - src: "2026-11-01-dsc09145.jpg"
+    title: "Stone elephant, Hoysala temple"
+    params:
+      camera: "Sony A7 III · 28–200mm · 39mm · f/6.7 · 1/1000s · ISO 1000"
+  - src: "2026-12-13-dsc09504.jpg"
+    title: "Red earth"
+    params:
+      camera: "Sony A7 III · 28–200mm · 83mm · f/8 · 1/200s · ISO 100"
+  - src: "2026-12-13-dsc09530.jpg"
+    title: "Flower fields"
+    params:
+      camera: "Sony A7 III · 28–200mm · 200mm · f/13 · 1/125s · ISO 160"
+  - src: "2026-01-25-dsc03671.jpg"
+    title: "Under the wind turbines"
+    params:
+      camera: "Sony A7 III · 28–200mm"
 ---
 
 Closer to home, between the longer trips.

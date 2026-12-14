@@ -8,10 +8,6 @@ build:
 # Captions and camera settings for each photo. Without a `photos:` list the page
 # shows every photo in this folder, sorted by file name (the date prefix).
 resources:
-  - src: "2026-09-29-dsc08423.jpg"
-    title: "Honeycomb vault"
-    params:
-      camera: "Sony A7 III · 28–200mm · 97mm · f/11 · 1/125s · ISO 400"
   - src: "2026-09-29-dsc08505.jpg"
     title: "Tiled dome, from below"
     params:
@@ -36,10 +32,6 @@ resources:
     title: "The tigers of Sher-Dor, Registan"
     params:
       camera: "Sony A7 III · 28–200mm · 164mm · f/11 · 1/250s · ISO 100"
-  - src: "2026-09-30-dsc08816.jpg"
-    title: "Registan at blue hour, Samarkand"
-    params:
-      camera: "Sony A7 III · 28–200mm · 86mm · f/6.3 · 1/100s · ISO 4000"
   - src: "2026-10-01-1000081763.jpg"
     title: "Madrasa portal"
     params:
@@ -72,6 +64,22 @@ resources:
     title: "Minaret at night"
     params:
       camera: "Sony A7 III · 28–200mm · 114mm · f/5 · 1/100s · ISO 2000"
+  - src: "2026-09-29-dsc08423.jpg"
+    title: "Honeycomb vault"
+    params:
+      camera: "Sony A7 III · 28–200mm · 97mm · f/11 · 1/125s · ISO 400"
+  - src: "2026-09-30-dsc08816.jpg"
+    title: "Registan at blue hour, Samarkand"
+    params:
+      camera: "Sony A7 III · 28–200mm · 86mm · f/6.3 · 1/100s · ISO 4000"
+  - src: "2026-10-01-dsc08939.jpg"
+    title: "Tilework through the arch"
+    params:
+      camera: "Sony A7 III · 28–200mm · 171mm · f/10 · 1/640s · ISO 200"
+  - src: "2026-10-01-dsc08968.jpg"
+    title: "Portal through the trees"
+    params:
+      camera: "Sony A7 III · 28–200mm · 96mm · f/8 · 1/250s · ISO 1000"
 ---
 
 Samarkand and Bukhara: tile, domes and minarets.

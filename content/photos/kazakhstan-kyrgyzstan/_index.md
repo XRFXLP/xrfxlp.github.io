@@ -16,10 +16,6 @@ resources:
     title: "The bike by the stream"
     params:
       camera: "Sony A7 III · 28–200mm · 28mm · f/9 · 1/320s · ISO 125"
-  - src: "2026-09-20-1000074992.jpg"
-    title: "Red canyon"
-    params:
-      camera: "Sony A7 III · 28–200mm · 73mm · f/11 · 1/400s · ISO 160"
   - src: "2026-09-20-dsc07500.jpg"
     title: "Contrail over the canyon"
     params:
@@ -32,14 +28,6 @@ resources:
     title: "Poplar avenue"
     params:
       camera: "Sony A7 III · 28–200mm · 57mm · f/9 · 1/250s · ISO 160"
-  - src: "2026-09-23-1000079542.jpg"
-    title: "Old Lada by the lake"
-    params:
-      camera: "Sony A7 III · 28–200mm · 36mm · f/9 · 1/100s · ISO 100"
-  - src: "2026-09-24-dsc07871.jpg"
-    title: "Alpine lake"
-    params:
-      camera: "Sony A7 III · 28–200mm · 28mm · f/10 · 1/1000s · ISO 400"
   - src: "2026-09-24-dsc07940.jpg"
     title: "Horses by the lake"
     params:
@@ -56,10 +44,6 @@ resources:
     title: "Red badlands"
     params:
       camera: "Sony A7 III · 28–200mm · 125mm · f/10 · 1/160s · ISO 50"
-  - src: "2026-09-26-1000078371.jpg"
-    title: "A lone poplar by the lake"
-    params:
-      camera: "Sony A7 III · 28–200mm · 70mm · f/13 · 1/160s · ISO 80"
   - src: "2026-09-27-1000079405.jpg"
     title: "Old bus under the snow peaks"
     params:
@@ -84,10 +68,6 @@ resources:
     title: "Valley and stream"
     params:
       camera: "Sony A7 III · 28–200mm · 36mm · f/13 · 1/200s · ISO 125"
-  - src: "2026-09-21-dsc07626.jpg"
-    title: "Two bikes in the autumn valley"
-    params:
-      camera: "Sony A7 III · 28–200mm · 31mm · f/13 · 1/320s · ISO 320"
   - src: "2026-09-28-dsc08380.jpg"
     title: "Two bikes before the snow range"
     params:
@@ -96,6 +76,66 @@ resources:
     title: "The lake mirroring the snow range"
     params:
       camera: "Sony A7 III · 28–200mm · 28mm · f/13 · 1/200s · ISO 125"
+  - src: "2026-09-20-1000074992.jpg"
+    title: "Red canyon"
+    params:
+      camera: "Sony A7 III · 28–200mm · 73mm · f/11 · 1/400s · ISO 160"
+  - src: "2026-09-19-1000075366.jpg"
+    title: "Bike by the winding stream"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/9 · 1/320s · ISO 125"
+  - src: "2026-09-25-1000077708.jpg"
+    title: "Above Issyk-Kul"
+    params:
+      camera: "Sony A7 III · 28–200mm · 30mm · f/10 · 1/1250s · ISO 500"
+  - src: "2026-09-26-1000078241.jpg"
+    title: "Red rock above the lake"
+    params:
+      camera: "Sony A7 III · 28–200mm · 136mm · f/13 · 1/640s · ISO 160"
+  - src: "2026-09-27-1000078898.jpg"
+    title: "Walkers below the snow range"
+    params:
+      camera: "Sony A7 III · 28–200mm · 109mm · f/18 · 1/640s · ISO 1250"
+  - src: "2026-09-27-1000078993-1.jpg"
+    title: "Snow range at dusk"
+    params:
+      camera: "Sony A7 III · 28–200mm · 66mm · f/13 · 1/640s · ISO 500"
+  - src: "2026-09-21-dsc07626.jpg"
+    title: "Two bikes in the autumn valley"
+    params:
+      camera: "Sony A7 III · 28–200mm · 31mm · f/13 · 1/320s · ISO 320"
+  - src: "2026-09-23-dsc07752.jpg"
+    title: "Lakeshore"
+    params:
+      camera: "Sony A7 III · 28–200mm · 48mm · f/8 · 1/1000s · ISO 160"
+  - src: "2026-09-23-dsc07780.jpg"
+    title: "Old Lada by the lake"
+    params:
+      camera: "Sony A7 III · 28–200mm · 36mm · f/9 · 1/100s · ISO 100"
+  - src: "2026-09-24-dsc07878.jpg"
+    title: "Alpine lake"
+    params:
+      camera: "Sony A7 III · 28–200mm · 33mm · f/10 · 1/1000s · ISO 500"
+  - src: "2026-09-24-dsc07969.jpg"
+    title: "Valley and forest"
+    params:
+      camera: "Sony A7 III · 28–200mm · 102mm · f/10 · 1/800s · ISO 400"
+  - src: "2026-09-25-dsc08051.jpg"
+    title: "Snow peak above the pines"
+    params:
+      camera: "Sony A7 III · 28–200mm · 129mm · f/5 · 1/250s · ISO 200"
+  - src: "2026-09-26-dsc08163.jpg"
+    title: "Trail through the badlands"
+    params:
+      camera: "Sony A7 III · 28–200mm · 64mm · f/13 · 1/125s · ISO 100"
+  - src: "2026-09-26-dsc08199.jpg"
+    title: "A lone poplar by the lake"
+    params:
+      camera: "Sony A7 III · 28–200mm · 70mm · f/13 · 1/160s · ISO 80"
+  - src: "2026-09-27-dsc08366.jpg"
+    title: "Yurts under storm clouds"
+    params:
+      camera: "Sony A7 III · 28–200mm · 45mm · f/13 · 1/160s · ISO 2500"
 ---
 
 Canyons, alpine lakes, open steppe and yurt camps.

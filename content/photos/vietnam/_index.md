@@ -28,10 +28,6 @@ resources:
     title: "Koi"
     params:
       camera: "Sony A7 III · 28–200mm · 200mm · f/5.6 · 1/2500s · ISO 2500"
-  - src: "2026-06-14-1000047368.jpg"
-    title: "Sunset over the lake, Hanoi"
-    params:
-      camera: "Sony A7 III · 28–200mm · 57mm · f/10 · 1/125s · ISO 64"
   - src: "2026-06-15-dsc06181.jpg"
     title: "The Huc Bridge, Hoan Kiem Lake"
     params:
@@ -92,7 +88,15 @@ resources:
     title: "Cat on the wall, Hà Giang"
     params:
       camera: "OnePlus 13 · 23mm · f/1.6 · 1/68s · ISO 1250"
-  - src: "2026-06-16-dsc06270-3.jpg"
+  - src: "2026-06-14-1000047368.jpg"
+    title: "Sunset over the lake, Hanoi"
+    params:
+      camera: "Sony A7 III · 28–200mm · 57mm · f/10 · 1/125s · ISO 64"
+  - src: "2026-06-15-1000047874.jpg"
+    title: "Pavilion on the lake, Hanoi"
+    params:
+      camera: "Sony A7 III · 28–200mm · 176mm · f/10 · 1/160s · ISO 200"
+  - src: "2026-06-16-dsc06270.jpg"
     title: "The valley road, Hà Giang"
     params:
       camera: "Sony A7 III · 28–200mm · 29mm · f/10 · 1/640s · ISO 2500"

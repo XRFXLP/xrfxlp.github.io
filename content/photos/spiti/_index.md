@@ -36,10 +36,6 @@ resources:
     title: "A local, in the snow"
     params:
       camera: "Sony A7 III · 28–200mm · 43mm · f/4 · 1/60s · ISO 125"
-  - src: "2026-03-23-dsc04707.jpg"
-    title: "Earth pillars"
-    params:
-      camera: "Sony A7 III · 28–200mm · 28mm · f/6.3 · 1/1000s · ISO 80"
   - src: "2026-03-23-2802.jpg"
     title: "Key Monastery"
     params:
@@ -48,10 +44,6 @@ resources:
     title: "Buddha on the ridge"
     params:
       camera: "Sony A7 III · 28–200mm · 28mm · f/16 · 1/1600s · ISO 1000"
-  - src: "2026-03-24-dsc04836.jpg"
-    title: "Ammonite fossil"
-    params:
-      camera: "Sony A7 III · 28–200mm · 28mm · f/2.8 · 1/1600s · ISO 100"
   - src: "2026-03-24-dsc05052-1.jpg"
     title: "Bharal crossing the snow"
     params:
@@ -84,14 +76,30 @@ resources:
     title: "A village through the cave window"
     params:
       camera: "Sony A7 III · 28–200mm · 28mm · f/11 · 1/1000s · ISO 640"
-  - src: "2026-03-25-dsc05098.jpg"
-    title: "Riding the snow track"
-    params:
-      camera: "Sony A7 III · 28–200mm · 28mm · f/16 · 1/1250s · ISO 250"
   - src: "2026-03-21-dsc04353.jpg"
     title: "Temple roof below the snow peaks"
     params:
       camera: "Sony A7 III · 28–200mm · 152mm · f/10 · 1/1250s · ISO 250"
+  - src: "2026-03-23-dsc04707.jpg"
+    title: "Earth pillars"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/6.3 · 1/1000s · ISO 80"
+  - src: "2026-03-23-dsc04745.jpg"
+    title: "Valley below the snow peaks"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/10 · 1/1000s · ISO 160"
+  - src: "2026-03-24-dsc04836.jpg"
+    title: "Ammonite fossil"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/2.8 · 1/1600s · ISO 100"
+  - src: "2026-03-24-pict-20260324-154700.jpg"
+    title: "Looking out over the snow range"
+    params:
+      camera: "Sony A7 III · 28–200mm · 47mm · f/16 · 1/2000s · ISO 2500"
+  - src: "2026-03-25-1000026543-1.jpg"
+    title: "Riding the snow track"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/16 · 1/1250s · ISO 250"
 ---
 
 Snowbound valleys, monasteries and blue sheep, on the motorcycle in March.
