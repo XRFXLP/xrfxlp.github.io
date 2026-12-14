@@ -96,6 +96,50 @@ resources:
     title: "Carrying a load through the snow"
     params:
       camera: "Sony A7 III · 28–200mm · 105mm · f/10 · 1/640s · ISO 100"
+  - src: "2026-03-21-dsc04295.jpg"
+    title: "Clouds settling in the valley"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/10 · 1/250s · ISO 125"
+  - src: "2026-03-21-dsc04368.jpg"
+    title: "The bike under the deodars"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/4 · 1/2000s · ISO 200"
+  - src: "2026-03-22-dsc04470.jpg"
+    title: "Parked on the ridge"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/14 · 1/250s · ISO 50"
+  - src: "2026-03-22-dsc04519.jpg"
+    title: "Monastery below the snow peaks"
+    params:
+      camera: "Sony A7 III · 28–200mm · 34mm · f/11 · 1/3200s · ISO 1600"
+  - src: "2026-03-22-dsc04528.jpg"
+    title: "Monastery on the snow slope"
+    params:
+      camera: "Sony A7 III · 28–200mm · 68mm · f/5 · 1/3200s · ISO 250"
+  - src: "2026-03-22-dsc04556.jpg"
+    title: "River through the gorge"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/5 · 1/3200s · ISO 500"
+  - src: "2026-03-23-dsc04739.jpg"
+    title: "Switchbacks above the Spiti valley"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/5 · 1/1000s · ISO 50"
+  - src: "2026-03-24-dsc04847.jpg"
+    title: "The post box at Hikkim"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/2.8 · 1/1600s · ISO 64"
+  - src: "2026-03-24-dsc04892.jpg"
+    title: "The bike below the snow plateau"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/11 · 1/2000s · ISO 500"
+  - src: "2026-03-25-dsc05089.jpg"
+    title: "Snow valley and stream"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/16 · 1/1250s · ISO 500"
+  - src: "2026-03-25-dsc05145.jpg"
+    title: "Snow ridges under a deep blue sky"
+    params:
+      camera: "Sony A7 III · 28–200mm · 63mm · f/10 · 1/640s · ISO 100"
 ---
 
 Snowbound valleys, monasteries and blue sheep, on the motorcycle in March.

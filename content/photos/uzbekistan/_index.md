@@ -80,6 +80,38 @@ resources:
     title: "Portal through the trees"
     params:
       camera: "Sony A7 III · 28–200mm · 96mm · f/8 · 1/250s · ISO 1000"
+  - src: "2026-09-30-dsc08828.jpg"
+    title: "The Registan at blue hour, Samarkand"
+    params:
+      camera: "Sony A7 III · 28–200mm · 64mm · f/6.3 · 1/100s · ISO 4000"
+  - src: "2026-10-01-dsc08938.jpg"
+    title: "Kalyan Minaret and the turquoise dome, Bukhara"
+    params:
+      camera: "Sony A7 III · 28–200mm · 66mm · f/10 · 1/640s · ISO 200"
+  - src: "2026-09-30-dsc08619.jpg"
+    title: "Carved columns and painted ceiling"
+    params:
+      camera: "Sony A7 III · 28–200mm · 90mm · f/10 · 1/320s · ISO 320"
+  - src: "2026-09-30-dsc08633.jpg"
+    title: "Painted ceiling, from below"
+    params:
+      camera: "Sony A7 III · 28–200mm · 200mm · f/10 · 1/200s · ISO 640"
+  - src: "2026-09-30-dsc08709.jpg"
+    title: "Ribbed turquoise domes"
+    params:
+      camera: "Sony A7 III · 28–200mm · 116mm · f/11 · 1/250s · ISO 200"
+  - src: "2026-09-30-dsc08597.jpg"
+    title: "The avenue of mausoleums, Shah-i-Zinda"
+    params:
+      camera: "Sony A7 III · 28–200mm · 76mm · f/10 · 1/160s · ISO 320"
+  - src: "2026-09-30-dsc08765.jpg"
+    title: "Tiled portal between two minarets"
+    params:
+      camera: "Sony A7 III · 28–200mm · 67mm · f/11 · 1/320s · ISO 320"
+  - src: "2026-10-01-dsc08864.jpg"
+    title: "Inside a blue-and-white dome"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/7.1 · 1/640s · ISO 2000"
 ---
 
 Samarkand and Bukhara: tile, domes and minarets.

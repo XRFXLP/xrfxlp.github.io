@@ -104,6 +104,42 @@ resources:
     title: "The valley road, Hà Giang"
     params:
       camera: "Sony A7 III · 28–200mm · 29mm · f/10 · 1/640s · ISO 2500"
+  - src: "2026-06-18-dsc06543.jpg"
+    title: "Ploughing the paddy with a buffalo"
+    params:
+      camera: "Sony A7 III · 28–200mm · 143mm · f/7.1 · 1/320s · ISO 160"
+  - src: "2026-06-19-dsc06597.jpg"
+    title: "Drawing wax patterns on cloth"
+    params:
+      camera: "Sony A7 III · 28–200mm · 46mm · f/5 · 1/500s · ISO 1600"
+  - src: "2026-06-16-dsc06212.jpg"
+    title: "Into the jungle bend"
+    params:
+      camera: "Sony A7 III · 28–200mm · 47mm · f/7.1 · 1/2000s · ISO 1000"
+  - src: "2026-06-18-dsc06563.jpg"
+    title: "The road down to the village"
+    params:
+      camera: "Sony A7 III · 28–200mm · 70mm · f/9 · 1/1000s · ISO 1600"
+  - src: "2026-06-16-dsc06207.jpg"
+    title: "Clouds on the ridge above the rice fields"
+    params:
+      camera: "Sony A7 III · 28–200mm · 56mm · f/7.1 · 1/2500s · ISO 1000"
+  - src: "2026-06-14-dsc06089.jpg"
+    title: "Old bike in a shop doorway, Hanoi"
+    params:
+      camera: "Sony A7 III · 28–200mm · 33mm · f/6.3 · 1/640s · ISO 4000"
+  - src: "2026-06-18-dsc06555.jpg"
+    title: "Village on the hillside"
+    params:
+      camera: "Sony A7 III · 28–200mm · 81mm · f/9 · 1/1000s · ISO 640"
+  - src: "2026-06-20-dsc06617.jpg"
+    title: "Pagoda tower under a blue sky"
+    params:
+      camera: "Sony A7 III · 28–200mm · 41mm · f/4.5 · 1/1600s · ISO 160"
+  - src: "2026-06-17-dsc06496.jpg"
+    title: "Golden Buddha in the cave"
+    params:
+      camera: "Sony A7 III · 28–200mm · 35mm · f/4 · 15s · ISO 6400"
 ---
 
 Hanoi, the Hà Giang loop in the far north, and the karst around Ninh Bình.

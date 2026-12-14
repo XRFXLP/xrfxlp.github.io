@@ -196,6 +196,62 @@ resources:
     title: "Under the wind turbines"
     params:
       camera: "Sony A7 III · 28–200mm"
+  - src: "2026-08-29-dsc07030.jpg"
+    title: "Parked at the old bazaar, Hampi"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/10 · 1/500s · ISO 500"
+  - src: "2026-11-15-dsc09401.jpg"
+    title: "Above the reservoir, red banks"
+    params:
+      camera: "Sony A7 III · 28–200mm · 53mm · f/11 · 1/200s · ISO 100"
+  - src: "2026-09-12-dsc07266.jpg"
+    title: "Sunset on the lake"
+    params:
+      camera: "Sony A7 III · 28–200mm · 74mm · f/5 · 1/4000s · ISO 640"
+  - src: "2026-08-29-dsc07104.jpg"
+    title: "River through the boulder country"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/8 · 1/800s · ISO 400"
+  - src: "2026-08-16-dsc06898.jpg"
+    title: "Tea valley under the mountains"
+    params:
+      camera: "Sony A7 III · 28–200mm · 51mm · f/10 · 1/800s · ISO 320"
+  - src: "2026-05-24-dsc05756.jpg"
+    title: "Areca grove on red earth"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/6.3 · 1/250s · ISO 1600"
+  - src: "2026-08-29-dsc07042.jpg"
+    title: "Ruins in the green fields, from above"
+    params:
+      camera: "Sony A7 III · 28–200mm · 38mm · f/10 · 1/500s · ISO 320"
+  - src: "2026-08-29-dsc07064.jpg"
+    title: "Ruined shrine on the rock"
+    params:
+      camera: "Sony A7 III · 28–200mm · 36mm · f/10 · 1/500s · ISO 100"
+  - src: "2026-05-01-dsc05545.jpg"
+    title: "Ruins on the granite at last light"
+    params:
+      camera: "Sony A7 III · 28–200mm · 30mm · f/10 · 1/250s · ISO 320"
+  - src: "2026-11-14-dsc09291.jpg"
+    title: "Waterfall in the mist"
+    params:
+      camera: "Sony A7 III · 28–200mm · 200mm · f/13 · 1/125s · ISO 640"
+  - src: "2026-04-26-dsc05488.jpg"
+    title: "Mist through the forest"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/5 · 1/6400s · ISO 8000"
+  - src: "2026-04-11-dsc05329.jpg"
+    title: "Down the tree-lined road"
+    params:
+      camera: "Sony A7 III · 28–200mm · 167mm · f/11 · 1/320s · ISO 800"
+  - src: "2026-11-01-dsc09180.jpg"
+    title: "Carved relief, Hoysala temple"
+    params:
+      camera: "Sony A7 III · 28–200mm · 85mm · f/6.7 · 1/350s · ISO 500"
+  - src: "2026-05-23-dsc05690.jpg"
+    title: "Buffaloes cooling off in the river"
+    params:
+      camera: "Sony A7 III · 28–200mm · 200mm · f/5.6 · 1/500s · ISO 100"
 ---
 
 Closer to home, between the longer trips.

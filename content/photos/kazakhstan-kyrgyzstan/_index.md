@@ -136,6 +136,58 @@ resources:
     title: "Yurts under storm clouds"
     params:
       camera: "Sony A7 III · 28–200mm · 45mm · f/13 · 1/160s · ISO 2500"
+  - src: "2026-09-27-dsc08237.jpg"
+    title: "Riding toward the snow range"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/11 · 1/400s · ISO 160"
+  - src: "2026-09-27-dsc08227.jpg"
+    title: "Two bikes on the pass under fresh snow"
+    params:
+      camera: "Sony A7 III · 28–200mm · 37mm · f/9 · 1/400s · ISO 160"
+  - src: "2026-09-27-dsc08315.jpg"
+    title: "The bikes below the snow peaks"
+    params:
+      camera: "Sony A7 III · 28–200mm · 41mm · f/10 · 1/640s · ISO 200"
+  - src: "2026-09-19-dsc07429.jpg"
+    title: "Above the layered valleys"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/11 · 1/320s · ISO 250"
+  - src: "2026-09-21-dsc07603.jpg"
+    title: "Mirror-still lake between the firs"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/10 · 1/80s · ISO 500"
+  - src: "2026-09-25-dsc08041.jpg"
+    title: "Yurt by the glacial river"
+    params:
+      camera: "Sony A7 III · 28–200mm · 43mm · f/7.1 · 1/125s · ISO 200"
+  - src: "2026-09-23-dsc07707.jpg"
+    title: "Sunset over the lake"
+    params:
+      camera: "Sony A7 III · 28–200mm · 58mm · f/9 · 1/250s · ISO 200"
+  - src: "2026-09-19-dsc07310.jpg"
+    title: "The bikes by the river in the gorge"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/9 · 1/320s · ISO 1000"
+  - src: "2026-09-20-dsc07571.jpg"
+    title: "Road through the golden grass"
+    params:
+      camera: "Sony A7 III · 28–200mm · 90mm · f/11 · 1/125s · ISO 100"
+  - src: "2026-09-24-dsc07919.jpg"
+    title: "Black horse among the firs"
+    params:
+      camera: "Sony A7 III · 28–200mm · 35mm · f/7.1 · 1/800s · ISO 250"
+  - src: "2026-09-24-dsc07843.jpg"
+    title: "Saddled horse above the valley"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/9 · 1/1250s · ISO 640"
+  - src: "2026-09-20-dsc07447.jpg"
+    title: "Straight road across the steppe"
+    params:
+      camera: "Sony A7 III · 28–200mm · 62mm · f/11 · 1/320s · ISO 160"
+  - src: "2026-09-27-dsc08241.jpg"
+    title: "Yurts below the snow-capped massif"
+    params:
+      camera: "Sony A7 III · 28–200mm · 82mm · f/11 · 1/400s · ISO 160"
 ---
 
 Canyons, alpine lakes, open steppe and yurt camps.
