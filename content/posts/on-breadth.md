@@ -14,9 +14,8 @@ But the problem is this choice is not "optimal" (here, the measure of optimality
 
 `1.` One aspect $$ X_1 $$ might contradict the other $$X_2$$, like caring about individuality and being part of the group. One, out of context, is not better than the other, but making a balance between them is pretty challenging. And sometimes when we see two different aspects as a substitute to each other, might turn out to be a really good complement of each other.
 
-`2.` Some carings are self-reinforcing, and coupled with our limited focus and single-threaded ness of the conscious mind; we slip down the slippery slope and care about just a few mutually-agreeing aspects.
+`2.` Some carings are self-reinforcing, and coupled with our limited focus and single-threadedness of the conscious mind; we slip down the slippery slope and care about just a few mutually-agreeing aspects.
 
-`3.` Sometimes what we care about cling with our identity and even if other aspects not contradict with the one we are caring of, it is challenging to opts others.
+`3.` Sometimes what we care about cling with our identity and even if other aspects do not contradict the one we care about, it is challenging to opt for others.
 
-Othrrs
 To solve this problem while caring about one aspect (if done consciously), one can think about the opposite-ish aspect and consider it, so one always stays at the boundary of caring rather than slipping down to a singular one.

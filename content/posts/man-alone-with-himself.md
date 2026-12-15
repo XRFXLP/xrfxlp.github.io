@@ -9,9 +9,9 @@ draft: false
 
 > ![img](https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1330567060i/5956506.jpg)
 
-This posthumously published book contains quotes and aphorism from german philosopher Friedrich Nietzsche. In this book, Nietzsche argues that humans are not content with simply living in the world as it is, they have a fundamental drive for creating, changing[as per their ideals and beliefs] and expressing themselves in this world and this is what give them a purpose and meaning of life.
+This posthumously published book contains quotes and aphorisms from German philosopher Friedrich Nietzsche. In this book, Nietzsche argues that humans are not content with simply living in the world as it is, they have a fundamental drive for creating, changing[as per their ideals and beliefs] and expressing themselves in this world and this is what gives them a purpose and meaning of life.
 
-Although, I've not understood substantial part of this book (not sure if the un-understanding is due to some not-used-to-idiomatic english or subject matter needs considerable amount of patience to digest), following are some of my "favroite" [which, I believe, captures the essence of intention of the book] quotes from the book:
+Although, I've not understood substantial part of this book (not sure if the un-understanding is due to some not-used-to-idiomatic english or subject matter needs considerable amount of patience to digest), following are some of my "favorite" [which, I believe, captures the essence of intention of the book] quotes from the book:
 
 > We criticize a thinker more sharply when he proposes a tenet that is disagreeable to us; and yet it would be more reasonable to do this when we find his tenet agreeable.
 

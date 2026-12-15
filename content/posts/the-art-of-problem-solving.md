@@ -8,7 +8,7 @@ ShowToc: true
 
 <!--more-->
 
-The book "The Art of Problem-Solving" discuss problem-solving in a system-thinking paradigm which authors argue to be inadequate in real-world problem-solving. System thinking involves studying the interrelationship and interaction between components and how the system fits in the world.
+The book "The Art of Problem-Solving" discusses problem-solving in a system-thinking paradigm which authors argue to be inadequate in real-world problem-solving. System thinking involves studying the interrelationship and interaction between components and how the system fits in the world.
 
 A puzzle is a problem one cannot solve because of a self-imposed constraint. Self-imposed constraints shackle creativity. Therefore, the key to freeing it lies in developing an ability to identify and deliberately remove such constraints. 
 
