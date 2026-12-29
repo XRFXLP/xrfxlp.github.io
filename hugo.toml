@@ -1,13 +1,14 @@
 baseURL = "https://xrfxlp.org/"
 languageCode = "en-gb"
-title = "Junkyard"
+title = "xrfxlp"
 theme = "PaperMod"
 paginate = 10
 enableEmoji = true
+disableKinds = ["taxonomy", "term", "rss"]
 copyright = "© 2026 Ajay Mishra · Photographs all rights reserved"
 
 [params]
-  description = "Thoughts on system science, philosophy, and other random stuff"
+  description = "Photos from motorcycle trips through the Himalaya, Central Asia, Vietnam and South India."
   author = "Ajay Mishra"
   DateFormat = "2 January 2006"
   defaultTheme = "dark"
@@ -21,15 +22,6 @@ copyright = "© 2026 Ajay Mishra · Photographs all rights reserved"
   TocOpen = false
   comments = false
 
-  [params.homeInfoParams]
-    Title = "About me"
-    Content = """
-Hi, I'm Ajay Mishra, System Software Engineer at NVIDIA. I blog about system science, philosophy, and other random stuff.
-
-Most of the original ideas are based off from books or talks or blogs. My goal is to get involved in the process of summarizing and thinking about the consequences of these ideas and get a more coherent, complete and in-depth understanding/insight on the topic. Other than that I like to write when things are out of control, check out [my post on writing](/posts/writing/).
-"""
-
-
   [[params.socialIcons]]
     name = "instagram"
     url = "https://instagram.com/xrfxlp"
@@ -39,18 +31,6 @@ Most of the original ideas are based off from books or talks or blogs. My goal i
 
   [params.assets]
     favicon = "/favicon.ico"
-
-  [params.fuseOpts]
-    isCaseSensitive = false
-    shouldSort = true
-    location = 0
-    distance = 1000
-    threshold = 0.4
-    minMatchCharLength = 0
-    keys = ["title", "permalink", "summary", "content"]
-
-[params.math]
-  enable = true
 
 [markup]
   [markup.goldmark]
@@ -69,40 +49,5 @@ Most of the original ideas are based off from books or talks or blogs. My goal i
   resampleFilter = "CatmullRom"
 
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
+  home = ["HTML"]
 
-[[menu.main]]
-  identifier = "home"
-  name = "Home"
-  url = "/"
-  weight = 10
-
-[[menu.main]]
-  identifier = "blog"
-  name = "Blog"
-  url = "/posts/"
-  weight = 20
-
-[[menu.main]]
-  identifier = "aphorisms"
-  name = "Aphorisms"
-  url = "/aphorisms/"
-  weight = 30
-
-[[menu.main]]
-  identifier = "about"
-  name = "About"
-  url = "/about/"
-  weight = 40
-
-[[menu.main]]
-  identifier = "readings"
-  name = "Readings"
-  url = "https://www.goodreads.com/review/list/29493134?shelf=read"
-  weight = 50
-
-[[menu.main]]
-  identifier = "search"
-  name = "Search"
-  url = "/search/"
-  weight = 60

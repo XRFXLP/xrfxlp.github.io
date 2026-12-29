@@ -18,11 +18,6 @@
 {{- with .Content }}
 <div class="post-content photo-intro">{{ . }}</div>
 {{- end }}
-{{- with .Params.post }}
-{{- with site.GetPage . }}
-<p class="photo-story"><a href="{{ .RelPermalink }}">Read the story: {{ .Title }} →</a></p>
-{{- end }}
-{{- end }}
 
 {{- if $items }}
 {{- if $isIndex }}<h2 class="photo-heading">Selected work</h2>{{ end }}
