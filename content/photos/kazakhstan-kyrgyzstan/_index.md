@@ -28,7 +28,7 @@ resources:
     title: "Poplar avenue"
     params:
       camera: "Sony A7 III · 28–200mm · 57mm · f/9 · 1/250s · ISO 160"
-  - src: "2026-09-24-dsc07940.jpg"
+  - src: "2026-09-24-1000076759.jpg"
     title: "Horses by the lake"
     params:
       camera: "Sony A7 III · 28–200mm · 40mm · f/7.1 · 1/800s · ISO 320"

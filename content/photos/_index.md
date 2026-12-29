@@ -41,7 +41,7 @@ photos:
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-19-1000075230.jpg"
   - src: "photos/uzbekistan/2026-10-01-dsc09017.jpg"
   - src: "photos/ladakh-winter/2026-12-26-1336-1000105749.jpg"
-  - src: "photos/kazakhstan-kyrgyzstan/2026-09-24-dsc07940.jpg"
+  - src: "photos/kazakhstan-kyrgyzstan/2026-09-24-1000076759.jpg"
   - src: "photos/vietnam/2026-06-16-img-20260616-200841.jpg"
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-25-1000077676.jpg"
   - src: "photos/south-india/2026-05-09-img20260509130719.jpg"
