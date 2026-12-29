@@ -76,10 +76,6 @@ resources:
     title: "Earth pillars"
     params:
       camera: "Sony A7 III · 28–200mm · 28mm · f/6.3 · 1/1000s · ISO 80"
-  - src: "2026-03-23-dsc04745.jpg"
-    title: "Valley below the snow peaks"
-    params:
-      camera: "Sony A7 III · 28–200mm · 28mm · f/10 · 1/1000s · ISO 160"
   - src: "2026-03-24-dsc04836.jpg"
     title: "Ammonite fossil"
     params:

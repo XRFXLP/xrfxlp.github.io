@@ -66,7 +66,7 @@ photos:
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-27-1000078993-1.jpg"
   - src: "photos/south-india/2026-11-15-1000093764.jpg"
   - src: "photos/spiti/2026-03-23-dsc04707.jpg"
-  - src: "photos/spiti/2026-03-23-dsc04745.jpg"
+  - src: "photos/spiti/2026-03-23-dsc04739.jpg"
   - src: "photos/south-india/2026-08-30-dsc07202.jpg"
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-21-dsc07626.jpg"
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-23-dsc07752.jpg"

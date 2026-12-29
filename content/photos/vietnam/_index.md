@@ -140,6 +140,10 @@ resources:
     title: "Golden Buddha in the cave"
     params:
       camera: "Sony A7 III · 28–200mm · 35mm · f/4 · 15s · ISO 6400"
+  - src: "2026-06-18-dsc06587.jpg"
+    title: "Wildflowers on the Hà Giang loop"
+    params:
+      camera: "Sony A7 III · 28–200mm · 76mm · f/7.1 · 1/640s · ISO 640"
 ---
 
 Hanoi, the Hà Giang loop in the far north, and the karst around Ninh Bình.
