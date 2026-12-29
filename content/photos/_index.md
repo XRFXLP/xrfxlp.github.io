@@ -70,7 +70,6 @@ photos:
   - src: "photos/south-india/2026-08-30-dsc07202.jpg"
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-21-dsc07626.jpg"
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-23-dsc07752.jpg"
-  - src: "photos/ladakh-winter/2026-12-24-0850-img20261224112039-1-2.jpg"
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-23-dsc07780.jpg"
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-24-dsc07878.jpg"
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-24-dsc07969.jpg"
@@ -78,7 +77,6 @@ photos:
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-26-dsc08163.jpg"
   - src: "photos/kazakhstan-kyrgyzstan/2026-09-27-dsc08366.jpg"
   - src: "photos/uzbekistan/2026-10-01-dsc08939.jpg"
-  - src: "photos/south-india/2026-12-13-dsc09530.jpg"
   - src: "photos/spiti/2026-03-24-pict-20260324-154700.jpg"
 ---
 
