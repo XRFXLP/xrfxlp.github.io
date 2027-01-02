@@ -140,4 +140,12 @@ resources:
     title: "Ducks on a half-frozen pond"
     params:
       camera: "Sony A7 III · 28–200mm · 28mm · f/13 · 1/200s · ISO 100"
+  - src: "2027-01-02-1128-dsc00171.jpg"
+    title: "An ice stupa, built to save winter water for spring"
+    params:
+      camera: "Sony A7 III · 28–200mm · 32mm · f/10 · 1/200s · ISO 80"
+  - src: "2027-01-02-1406-1000107447.jpg"
+    title: "A footbridge over the Indus"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/10 · 1/200s · ISO 200"
 ---
