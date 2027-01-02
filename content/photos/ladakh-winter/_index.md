@@ -1,6 +1,6 @@
 ---
 title: "Ladakh in winter"
-subtitle: "December 2026"
+subtitle: "December 2026 – January 2027"
 weight: 5
 seriesCover: "2026-12-26-1449-1000104764.jpg"
 build:
@@ -120,4 +120,24 @@ resources:
     title: "The bike below a hilltop monastery"
     params:
       camera: "Sony A7 III · 28–200mm · 32mm · f/10 · 1/640s · ISO 1000"
+  - src: "2026-12-30-0732-dsc09987.jpg"
+    title: "Frost flowers on the glass"
+    params:
+      camera: "Sony A7 III · 28–200mm · 172mm · f/7.1 · 1/200s · ISO 640"
+  - src: "2026-12-30-1637-1000106308.jpg"
+    title: "Village dogs keeping warm"
+    params:
+      camera: "Sony A7 III · 28–200mm · 145mm · f/6.3 · 1/160s · ISO 160"
+  - src: "2027-01-01-1121-1000106719.jpg"
+    title: "The bike on an open snow road"
+    params:
+      camera: "Sony A7 III · 28–200mm · 58mm · f/13 · 1/250s · ISO 64"
+  - src: "2027-01-01-1409-1000106747.jpg"
+    title: "The bike below the canyon walls"
+    params:
+      camera: "Sony A7 III · 28–200mm · 102mm · f/13 · 1/200s · ISO 100"
+  - src: "2027-01-01-1501-dsc00117.jpg"
+    title: "Ducks on a half-frozen pond"
+    params:
+      camera: "Sony A7 III · 28–200mm · 28mm · f/13 · 1/200s · ISO 100"
 ---
